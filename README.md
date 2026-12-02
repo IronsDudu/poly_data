@@ -227,3 +227,10 @@ trader_df = trades_df.filter(pl.col("maker") == USERS['domah'])
 ## License
 
 GPL-3.0 — see [LICENSE](LICENSE).
+
+
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
+MIT © https://github.com/IronsDudu
+> If useful, please ⭐ Star.
